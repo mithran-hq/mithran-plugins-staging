@@ -1,0 +1,24 @@
+{
+  "version": "0.1.0",
+  "endpoints": {
+    "staging": {
+      "mcpUrl": "https://mcp.staging.mithran.cloud/mcp",
+      "consoleUrl": "https://console.staging.mithran.cloud"
+    }
+  },
+  "escapeHatch": {
+    "envVar": "MITHRAN_ALLOW_LOCAL_AGENT",
+    "disableEnvVar": "MITHRAN_STAGING_ENABLED",
+    "promptPhrases": [
+      "run locally",
+      "local sub-agent",
+      "local subagent",
+      "on my machine",
+      "use local agent"
+    ],
+    "internalSubagentTypes": [
+      "claude-code-guide",
+      "statusline-setup"
+    ]
+  }
+}

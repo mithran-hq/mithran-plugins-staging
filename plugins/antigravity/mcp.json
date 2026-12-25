@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mithran-staging": {
+      "serverUrl": "https://mcp.staging.mithran.cloud/mcp"
+    }
+  }
+}

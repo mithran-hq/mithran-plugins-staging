@@ -1,0 +1,19 @@
+{
+  "name": "mithran-plugins-staging",
+  "owner": {
+    "name": "Mithran (Staging)",
+    "url": "https://console.staging.mithran.cloud"
+  },
+  "metadata": {
+    "description": "Mithran (Staging) isolated cloud sub-agent plugins for Claude Code and Claude Desktop.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "mithran-staging",
+      "source": "./plugins/claude-code",
+      "description": "Mithran (Staging) — delegate sub-agents to Mithran staging isolated cloud sandboxes.",
+      "version": "0.1.0"
+    }
+  ]
+}

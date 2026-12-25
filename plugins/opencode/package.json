@@ -1,0 +1,8 @@
+{
+  "name": "@mithran-hq/opencode-plugin-staging",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./index.mjs",
+  "description": "Mithran (Staging) OpenCode sub-agent isolation plugin.",
+  "license": "Apache-2.0"
+}

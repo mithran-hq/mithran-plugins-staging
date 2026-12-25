@@ -1,0 +1,12 @@
+{
+  "name": "mithran-staging",
+  "version": "0.1.0",
+  "description": "Mithran (Staging) — delegate sub-agents to Mithran staging isolated cloud sandboxes with automatic model/effort routing and zero-credential guest isolation.",
+  "author": {
+    "name": "Mithran (Staging)",
+    "url": "https://console.staging.mithran.cloud"
+  },
+  "homepage": "https://console.staging.mithran.cloud",
+  "repository": "https://github.com/mithran-hq/mithran-plugins-staging",
+  "license": "Apache-2.0"
+}
