@@ -4,6 +4,10 @@
     "staging": {
       "mcpUrl": "https://mcp.staging.mithran.cloud/mcp",
       "consoleUrl": "https://console.staging.mithran.cloud"
+    },
+    "lab": {
+      "mcpUrl": "https://mcp.lab.mithran.cloud/mcp",
+      "consoleUrl": "https://console.lab.mithran.cloud"
     }
   },
   "escapeHatch": {
