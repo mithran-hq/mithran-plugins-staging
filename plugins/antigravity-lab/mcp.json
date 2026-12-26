@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mithran-lab": {
+      "serverUrl": "https://mcp.lab.mithran.cloud/mcp"
+    }
+  }
+}

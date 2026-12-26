@@ -1,0 +1,14 @@
+{
+  "name": "mithran-lab",
+  "version": "0.1.0",
+  "description": "Mithran (Lab) — delegate sub-agents to Mithran LAN lab isolated Firecracker sandboxes with automatic model/effort routing and zero-credential guest isolation.",
+  "author": {
+    "name": "Mithran (Lab)",
+    "url": "https://console.lab.mithran.cloud"
+  },
+  "homepage": "https://console.lab.mithran.cloud",
+  "repository": "https://github.com/mithran-hq/mithran-plugins-staging",
+  "license": "Apache-2.0",
+  "mcpServers": "./.mcp.json",
+  "hooks": "./hooks/hooks.json"
+}
